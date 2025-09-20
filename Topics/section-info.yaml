@@ -1,0 +1,34 @@
+content:
+  - "Basic literals  numbers, strings and characters"
+  - Writing first program
+  - Printing data
+  - Types and variables
+  - Comments
+  - Reading user's input with Scanner
+  - Arithmetic operations
+  - Integer types and operations
+  - Increment and decrement
+  - Comparing values. Relational operators
+  - Conditional statement
+  - One-line condition with ternary operator
+  - Break and continue. Branching
+  - Declaring methods
+  - Method  main
+  - Multiple conditions  switch
+  - Array
+  - Overloading
+  - Iterating over arrays
+  - Errors in programs
+  - NullPointerException
+  - Defining classes
+  - Instance methods
+  - Grouping classes with packages
+  - Initializing new instances. Constructor
+  - Getters and setters
+  - Inheritance
+  - Object class
+  - Multiple constructors
+  - Keyword  super
+  - Static members
+  - Method overriding
+  - Polymorphism
